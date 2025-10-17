@@ -1,0 +1,27 @@
+# Dependency folders
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build output
+dist/
+build/
+.next/
+
+# Environment files
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE & cache
+.vscode/
+.cache/
+*.log
+
+# OneDrive sync metadata
+*.tmp
+~$*
+desktop.ini
